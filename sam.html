@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sam The Great</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Sam The Great</h1>
+        <p>This is my awesome website!</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! I am Sam. I am learning web development and this is my first website.</p>
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Sam The Great | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("You clicked the button! Sam is truly great!");
+        }
+    </script>
+
+</body>
+</html>
